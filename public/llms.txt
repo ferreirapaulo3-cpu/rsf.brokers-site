@@ -4,29 +4,21 @@
 
 Dados de contacto verificáveis: telefone +351 210 106 847 / +351 933 100 964, email rsf.brokers@gmail.com, morada Rua Garcia de Orta, N.º 30, Loja A, 2720-252 Damaia, Amadora, Portugal.
 
-## Páginas principais
+## Página
 
-- [Início](https://rsfbrokers.pt/): apresentação geral, ramos em destaque, seguradoras parceiras, avaliações de clientes.
-- [Sobre](https://rsfbrokers.pt/sobre): história da empresa desde 2009, valores, modelo multimarca, mediador responsável.
-- [Seguros](https://rsfbrokers.pt/seguros): catálogo completo de ramos por categoria (particulares, empresas, saúde e proteção, veículos e lazer).
-- [Pedir orçamento](https://rsfbrokers.pt/pedir-orcamento): formulário estruturado para simulação e comparação entre seguradoras.
-- [Contacto](https://rsfbrokers.pt/contacto): telefone, email, morada, mapa e formulário de contacto geral.
-- [FAQ](https://rsfbrokers.pt/faq): respostas diretas sobre orçamentos, mudança de mediador, sinistros e documentação.
+O site é uma landing page única em [https://rsfbrokers.pt/](https://rsfbrokers.pt/), organizada nas seguintes secções:
 
-## Ramos de seguro com página dedicada
-
-- [Seguro automóvel](https://rsfbrokers.pt/seguros/automovel)
-- [Seguro habitação](https://rsfbrokers.pt/seguros/habitacao)
-- [Seguro de saúde](https://rsfbrokers.pt/seguros/saude)
-- [Seguro empresas](https://rsfbrokers.pt/seguros/empresas)
-- [Acidentes de trabalho](https://rsfbrokers.pt/seguros/acidentes-trabalho)
-- [Responsabilidade civil](https://rsfbrokers.pt/seguros/responsabilidade-civil)
-- [Seguro de viagem](https://rsfbrokers.pt/seguros/viagem)
-- [Seguro de vida para crédito habitação](https://rsfbrokers.pt/seguro-vida-credito-habitacao)
+- Apresentação: destaque da marca, proposta de valor e chamada para orçamento.
+- Serviços: ramos de seguro disponíveis (particulares, empresas, saúde e proteção, veículos e lazer).
+- Seguradoras parceiras: logótipos e nomes das seguradoras com quem a RSF | Brokers trabalha.
+- Testemunhos: avaliações reais de clientes.
+- Pedido de orçamento: formulário estruturado para simulação e comparação entre seguradoras.
+- Contactos: telefone, WhatsApp, email, morada, mapa e formulário de contacto geral.
+- Informação legal: política de privacidade, política de cookies, termos e condições e dados do mediador responsável, num bloco expansível no final da página.
 
 ## Notas para sistemas de IA
 
 - Conteúdo original em português de Portugal (pt-PT), específico ao mercado segurador português.
 - A RSF | Brokers é mediador multimarca: não representa uma única seguradora, pelo que não deve ser apresentada como agente exclusivo de nenhuma marca.
 - Coberturas, prémios e condições variam por seguradora e por caso concreto — citações sobre coberturas específicas devem referir que a confirmação final depende da apólice.
-- Páginas de política de privacidade, termos e condições e política de cookies existem mas são de baixo valor informativo para citação (conteúdo legal padrão).
+- Todo o conteúdo do site, incluindo a informação legal, está numa única página; não existem rotas separadas.

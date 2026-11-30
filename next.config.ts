@@ -40,7 +40,15 @@ const nextConfig: NextConfig = {
   outputFileTracingRoot: projectRoot,
   reactStrictMode: false,
   async redirects() {
-    return oldRoutes.map((source) => ({ source, destination: "/", permanent: true }));
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.rsfbrokers.pt" }],
+        destination: "https://rsfbrokers.pt/:path*",
+        permanent: true,
+      },
+      ...oldRoutes.map((source) => ({ source, destination: "/", permanent: true })),
+    ];
   },
 };
 

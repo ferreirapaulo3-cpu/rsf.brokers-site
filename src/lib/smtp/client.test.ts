@@ -84,12 +84,12 @@ function startFakeSmtpServer(expected: { user: string; pass: string }) {
 }
 
 test("sendMailSmtp completes a full plaintext conversation against a fake server", async () => {
-  const fake = startFakeSmtpServer({ user: "leads@rsf-brokers.pt", pass: "s3cret" });
+  const fake = startFakeSmtpServer({ user: "leads@rsfbrokers.pt", pass: "s3cret" });
   const port = await fake.listen();
 
   try {
     const message = buildMessage({
-      from: "leads@rsf-brokers.pt",
+      from: "leads@rsfbrokers.pt",
       to: "rsf.brokers@gmail.com",
       subject: "Teste",
       text: "Corpo do email de teste",
@@ -100,9 +100,9 @@ test("sendMailSmtp completes a full plaintext conversation against a fake server
         host: "127.0.0.1",
         port,
         secure: "none",
-        user: "leads@rsf-brokers.pt",
+        user: "leads@rsfbrokers.pt",
         pass: "s3cret",
-        envelopeFrom: "leads@rsf-brokers.pt",
+        envelopeFrom: "leads@rsfbrokers.pt",
         envelopeTo: "rsf.brokers@gmail.com",
         timeoutMs: 3000,
       },
@@ -110,7 +110,7 @@ test("sendMailSmtp completes a full plaintext conversation against a fake server
     );
 
     const received = fake.getReceived();
-    assert.equal(received.mailFrom, "MAIL FROM:<leads@rsf-brokers.pt>");
+    assert.equal(received.mailFrom, "MAIL FROM:<leads@rsfbrokers.pt>");
     assert.equal(received.rcptTo, "RCPT TO:<rsf.brokers@gmail.com>");
     assert.ok(received.data?.includes("Content-Transfer-Encoding: base64"));
     const [, b64Body] = received.data!.split("\r\n\r\n");
@@ -121,7 +121,7 @@ test("sendMailSmtp completes a full plaintext conversation against a fake server
 });
 
 test("sendMailSmtp throws SmtpError on wrong credentials instead of failing silently", async () => {
-  const fake = startFakeSmtpServer({ user: "leads@rsf-brokers.pt", pass: "s3cret" });
+  const fake = startFakeSmtpServer({ user: "leads@rsfbrokers.pt", pass: "s3cret" });
   const port = await fake.listen();
 
   try {
@@ -133,7 +133,7 @@ test("sendMailSmtp throws SmtpError on wrong credentials instead of failing sile
             host: "127.0.0.1",
             port,
             secure: "none",
-            user: "leads@rsf-brokers.pt",
+            user: "leads@rsfbrokers.pt",
             pass: "WRONG",
             envelopeFrom: "a@a.pt",
             envelopeTo: "b@b.pt",

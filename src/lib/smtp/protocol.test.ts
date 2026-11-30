@@ -34,13 +34,13 @@ test("foldBase64 wraps at 76 chars", () => {
 
 test("buildMessage produces decodable base64 body and encoded subject", () => {
   const msg = buildMessage({
-    from: "no-reply@rsf-brokers.pt",
+    from: "no-reply@rsfbrokers.pt",
     to: "rsf.brokers@gmail.com",
     subject: "Pedido de orçamento - Automóvel",
     text: "Nome: João\nMensagem: preciso de um seguro",
     replyTo: "joao@example.com",
   });
-  assert.match(msg, /^From: no-reply@rsf-brokers\.pt\r\n/);
+  assert.match(msg, /^From: no-reply@rsfbrokers\.pt\r\n/);
   assert.match(msg, /Reply-To: joao@example\.com\r\n/);
   assert.match(msg, /Content-Transfer-Encoding: base64\r\n/);
   const [, bodyB64] = msg.split("\r\n\r\n");
@@ -50,7 +50,7 @@ test("buildMessage produces decodable base64 body and encoded subject", () => {
 
 test("buildMessage strips CRLF injected via a form field", () => {
   const msg = buildMessage({
-    from: "no-reply@rsf-brokers.pt",
+    from: "no-reply@rsfbrokers.pt",
     to: "rsf.brokers@gmail.com",
     subject: "x",
     text: "corpo",

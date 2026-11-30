@@ -2,7 +2,7 @@
  * Endereço base do site (canónico, Open Graph, sitemap, schema).
  * Ordem: variável SITE_URL → DEFAULT_SITE_URL.
  */
-const DEFAULT_SITE_URL = "https://rsf-brokers.pt";
+const DEFAULT_SITE_URL = "https://rsfbrokers.pt";
 
 function resolve(): string {
   const fromEnv = process.env.SITE_URL?.trim();
