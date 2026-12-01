@@ -12,6 +12,9 @@ export default defineConfig({
       notFoundHandling: "none",
       runWorkerFirst: ["/*", "!/_next/static/*", "!/*/_next/static/*"],
     },
+    // Custom Domains do Worker — equivalente a routes com zone_name "rsfbrokers.pt"
+    // e custom_domain: true no wrangler.toml/painel (strings = só tráfego de produção).
+    domains: ["rsfbrokers.pt", "www.rsfbrokers.pt"],
     env: {
       ASSETS: bindings.assets(),
       SITE_URL: bindings.text("https://rsfbrokers.pt"),
