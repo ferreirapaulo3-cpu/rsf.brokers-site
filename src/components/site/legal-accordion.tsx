@@ -87,6 +87,13 @@ export function LegalAccordion() {
             (CNPD).
           </p>
 
+          <h4 className={h4}>Estatísticas de visitas</h4>
+          <p className={p}>
+            Para medir o número de visitas e as páginas mais vistas, o website utiliza o Ahrefs Web
+            Analytics, um serviço de estatísticas agregadas que não recorre a cookies e não recolhe
+            dados pessoais identificáveis dos visitantes.
+          </p>
+
           <h4 className={h4}>Segurança e cookies</h4>
           <p className={p}>
             Aplicamos medidas técnicas e organizativas adequadas: o website é servido em HTTPS, os acessos
@@ -120,8 +127,10 @@ export function LegalAccordion() {
 
           <h4 className={h4}>Cookies utilizados</h4>
           <p className={p}>
-            O website da RSF | Brokers <strong>não utiliza cookies de analítica nem cookies próprios</strong> de
-            qualquer tipo. A única origem de cookies é o mapa do Google incorporado na secção de Contactos.
+            O website da RSF | Brokers <strong>não utiliza cookies próprios</strong> de qualquer tipo. Para
+            estatísticas de visitas, utilizamos o Ahrefs Web Analytics, um serviço que não recorre a
+            cookies e não recolhe dados pessoais identificáveis — apenas estatísticas agregadas de
+            visitas. A única origem de cookies é o mapa do Google incorporado na secção de Contactos.
           </p>
           <div className="overflow-x-auto my-6">
             <table className="w-full text-sm border border-border rounded-md overflow-hidden">

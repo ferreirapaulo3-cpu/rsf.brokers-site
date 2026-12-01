@@ -29,7 +29,7 @@ export function proxy(request: NextRequest) {
     img-src 'self';
     font-src 'self';
     frame-src https://www.google.com;
-    connect-src 'self';
+    connect-src 'self' https://analytics.ahrefs.com;
     form-action 'self';
     base-uri 'self';
     object-src 'none';
