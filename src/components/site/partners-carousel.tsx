@@ -29,13 +29,13 @@ export function PartnersCarousel({ partners }: { partners: string[] }) {
                     <span className="partners-marquee__pill" aria-hidden="true" />
                     <span
                       className="partners-marquee__mark"
-                      role={copy === 0 ? "img" : undefined}
-                      aria-label={copy === 0 ? partner : undefined}
+                      aria-hidden="true"
                       style={{ ...size, maskImage: mask, WebkitMaskImage: mask }}
                     />
                     <img
                       src={logo.src}
-                      alt=""
+                      alt={copy === 0 ? partner : ""}
+                      aria-hidden={copy === 1 ? true : undefined}
                       width={logo.width}
                       height={logo.height}
                       loading="eager"
