@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     template: "%s | RSF | Brokers",
   },
   description:
-    "Mediação de seguros multimarca para particulares e empresas em Amadora. Automóvel, habitação, saúde, vida, crédito habitação e mais. Peça orçamento gratuito.",
+    "Mediação de seguros multimarca em Amadora. Automóvel, habitação, saúde, vida e crédito habitação. Peça orçamento gratuito.",
   keywords: [
     "mediador de seguros Amadora",
     "seguros multimarca",
