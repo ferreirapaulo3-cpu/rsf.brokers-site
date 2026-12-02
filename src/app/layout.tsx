@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Mediador de Seguros em Amadora | RSF | Brokers",
     description:
-      "Seguros para particulares e empresas, com comparação entre várias seguradoras. Análise das necessidades, recomendação equilibrada entre preço e serviço.",
+      "Seguros para particulares e empresas: comparamos seguradoras e recomendamos o melhor equilíbrio entre preço e serviço.",
     url: SITE_URL,
     siteName: "RSF | Brokers",
     locale: "pt_PT",
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Mediador de Seguros em Amadora | RSF | Brokers",
     description:
-      "Seguros multimarca para particulares e empresas. Análise, comparação e recomendação entre várias seguradoras.",
+      "Seguros para particulares e empresas: comparamos seguradoras e recomendamos o melhor equilíbrio entre preço e serviço.",
     images: ["/og-image.png"],
   },
   robots: {
