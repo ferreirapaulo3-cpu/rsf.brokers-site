@@ -80,9 +80,21 @@ export function SiteFooter() {
             © {new Date().getFullYear()} RSF | Brokers — Negócios Seguros. Mediador de seguros. Todos os
             direitos reservados. Registo ISP: 309 302 840.
           </p>
-          <a href="#legal" className={cn("text-center md:text-right hover:text-accent transition-colors", focusRing)}>
-            Informação legal
-          </a>
+          <div className="flex flex-col items-center gap-3 md:flex-row md:items-center md:gap-4">
+            <a href="#legal" className={cn("text-center md:text-right hover:text-accent transition-colors", focusRing)}>
+              Informação legal
+            </a>
+            <a
+              href="https://liamestudio.pt"
+              target="_blank"
+              rel="noopener"
+              aria-label="Liame (abre num novo separador)"
+              className={cn("flex items-center gap-1.5 text-primary-foreground/70 hover:text-accent transition-colors", focusRing)}
+            >
+              <span>Powered by</span>
+              <img src="/images/liame-wordmark.svg" alt="Liame" className="h-4 w-auto" />
+            </a>
+          </div>
         </div>
       </div>
     </footer>
