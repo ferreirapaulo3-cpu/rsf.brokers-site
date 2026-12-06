@@ -49,10 +49,10 @@ export function proxy(request: NextRequest) {
   response.headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
   response.headers.set("Permissions-Policy", "camera=(), microphone=(), geolocation=()");
   // HSTS só em produção: exige que o domínio sirva sempre HTTPS (reverse proxy da VPS,
-  // conforme PREVIEW.md). max-age moderado (6 meses) e sem includeSubDomains/preload —
+  // conforme PREVIEW.md). max-age de 12 meses e sem includeSubDomains/preload —
   // alargar só depois de confirmar em produção real que não há regressão para HTTP.
   if (!isDev) {
-    response.headers.set("Strict-Transport-Security", "max-age=15552000");
+    response.headers.set("Strict-Transport-Security", "max-age=31536000");
   }
   return response;
 }
