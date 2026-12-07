@@ -179,7 +179,7 @@ export function QuoteForm({
         />
         <span className="text-muted-foreground leading-snug">
           Aceito o tratamento dos meus dados para resposta a este pedido, conforme a{" "}
-          <a href="/politica-privacidade" className="text-primary underline">Política de Privacidade</a>. *
+          <a href="#legal" className="text-primary underline">Política de Privacidade</a>. *
         </span>
       </label>
       {errors.consent && <p className="text-xs text-destructive">{errors.consent.message}</p>}
