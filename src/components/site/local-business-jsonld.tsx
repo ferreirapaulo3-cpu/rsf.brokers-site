@@ -19,13 +19,13 @@ export async function LocalBusinessJsonLd() {
         publisher: { "@id": `${SITE_URL}/#agency` },
       },
       {
-        "@type": ["InsuranceAgency", "LocalBusiness"],
+        "@type": ["InsuranceAgency", "LocalBusiness", "Organization"],
         "@id": `${SITE_URL}/#agency`,
         name: site.name,
         alternateName: `${site.name} — ${site.tagline}`,
         description:
           "Mediador de seguros multimarca em Amadora. Seguros para particulares e empresas, escolhidos entre várias seguradoras.",
-        url: SITE_URL,
+        url: `${SITE_URL}/`,
         logo: `${SITE_URL}/icon-512.png`,
         image: [`${SITE_URL}/og-image.png`],
         telephone: [site.phones.fixedHref, site.phones.mobileHref],
