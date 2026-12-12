@@ -55,7 +55,7 @@ export function WhatsAppFloat() {
       aria-hidden={hiddenFromA11y || undefined}
       tabIndex={hiddenFromA11y ? -1 : undefined}
       className={cn(
-        "fixed bottom-5 right-5 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg outline-none transition-colors hover:bg-[#1ebe5a] focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
+        "fixed bottom-5 right-5 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-[#188842] text-white shadow-lg outline-none transition-colors hover:bg-[#168841] focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
         "max-md:transition-[opacity,transform] max-md:duration-300 motion-reduce:max-md:transition-none",
         revealed
           ? "max-md:opacity-100 max-md:translate-y-0"
