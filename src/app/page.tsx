@@ -246,7 +246,7 @@ export default function HomePage() {
                 <Button asChild size="lg" variant="outline">
                   <a href={`tel:${site.phones.fixedHref}`}><Phone className="w-4 h-4" /> Ligar: {site.phones.fixed}</a>
                 </Button>
-                <Button asChild size="lg" className="bg-[#25D366] hover:bg-[#1ebe5a] text-white">
+                <Button asChild size="lg" className="bg-[#25D366] hover:bg-[#1ebe5a] text-[#0f5529]">
                   <a href="https://wa.me/351933100964" target="_blank" rel="noopener noreferrer">
                     WhatsApp: {site.phones.mobile}
                   </a>
