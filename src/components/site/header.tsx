@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Menu, Phone, Mail, MapPin, Facebook } from "lucide-react";
 import { site, nav } from "@/lib/site-data";
 import { Button } from "@/components/ui/button";
@@ -15,16 +15,31 @@ const navLinkClass =
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const headerRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+
+    const setHeaderHeight = () => {
+      if (headerRef.current) {
+        document.documentElement.style.setProperty(
+          "--rsf-header-height",
+          `${headerRef.current.offsetHeight}px`
+        );
+      }
+    };
+    setHeaderHeight();
+    window.addEventListener("resize", setHeaderHeight);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", setHeaderHeight);
+    };
   }, []);
 
   return (
-    <header className="sticky top-0 z-50">
+    <header className="sticky top-0 z-50" ref={headerRef}>
       {/* Top utility bar */}
       <div className="hidden md:block bg-primary text-primary-foreground">
         <div className="container-rsf flex items-center justify-between h-9 text-[0.8125rem]">
