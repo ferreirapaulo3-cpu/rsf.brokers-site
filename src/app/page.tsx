@@ -42,7 +42,10 @@ export default function HomePage() {
   return (
     <>
       {/* APRESENTAÇÃO */}
-      <section id="inicio" className="relative bg-primary text-primary-foreground overflow-hidden scroll-mt-20">
+      <section
+        id="inicio"
+        className="relative bg-primary text-primary-foreground overflow-hidden scroll-mt-20 max-md:min-h-[calc(100svh-var(--rsf-header-height,81px))] max-md:flex max-md:flex-col max-md:justify-center"
+      >
         <HeroVideo />
         <div
           aria-hidden="true"
