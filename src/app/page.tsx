@@ -50,10 +50,10 @@ export default function HomePage() {
         />
         <div className="container-rsf relative z-10 py-16 md:py-20">
           <div className="max-w-2xl">
-            <Badge variant="secondary" className="mb-5 bg-accent/20 text-accent border-accent/30">
+            <Badge variant="secondary" className="mb-3 md:mb-5 bg-accent/20 text-accent border-accent/30">
               Mediador multimarca · Amadora · desde 2009
             </Badge>
-            <h1 className="hero-text font-serif text-4xl md:text-5xl leading-tight mb-8 text-balance">
+            <h1 className="hero-text font-serif text-3xl md:text-5xl leading-tight mb-6 md:mb-8 text-balance">
               Seguros para particulares e empresas, com comparação entre várias seguradoras.
             </h1>
             <div className="flex flex-col sm:flex-row gap-3">
@@ -64,7 +64,7 @@ export default function HomePage() {
                 <a href={`tel:${site.phones.fixedHref}`}><Phone className="w-4 h-4" /> Ligar: {site.phones.fixed}</a>
               </Button>
             </div>
-            <div className="grid grid-cols-3 gap-6 mt-8 md:mt-9 pt-7 border-t border-primary-foreground/15">
+            <div className="grid grid-cols-3 gap-6 mt-6 md:mt-9 pt-5 md:pt-7 border-t border-primary-foreground/15">
               {heroStats.map((s) => (
                 <div key={s.label} className="hero-text text-center">
                   <div className="font-serif text-[3.17rem] md:text-[3.82rem] leading-none text-accent"><CountUp end={s.value} suffix="+" /></div>
