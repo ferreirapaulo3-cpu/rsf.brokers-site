@@ -7,6 +7,12 @@ export function sanitizeHeaderValue(value: string): string {
 
 const isAsciiPrintable = (s: string) => /^[\x20-\x7e]*$/.test(s);
 
+/** Extracts the bare email from a `"Nome <email>"` header value; a plain email passes through unchanged. */
+export function extractEmailAddress(value: string): string {
+  const match = /<([^>]+)>\s*$/.exec(value.trim());
+  return (match ? match[1] : value).trim();
+}
+
 /** RFC 2047-encodes a header value when it contains non-ASCII characters (e.g. "João", "orçamento"). */
 export function encodeHeaderValue(value: string): string {
   const clean = sanitizeHeaderValue(value);
