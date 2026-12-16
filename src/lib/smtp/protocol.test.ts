@@ -5,12 +5,21 @@ import {
   encodeHeaderValue,
   foldBase64,
   buildMessage,
+  extractEmailAddress,
   SmtpResponseReader,
 } from "./protocol";
 
 test("sanitizeHeaderValue strips CR/LF (header injection)", () => {
   assert.equal(sanitizeHeaderValue("ok\r\nBcc: attacker@evil.tld"), "ok Bcc: attacker@evil.tld");
   assert.equal(sanitizeHeaderValue("  trim me  "), "trim me");
+});
+
+test("extractEmailAddress pulls the address out of \"Nome <email>\"", () => {
+  assert.equal(extractEmailAddress("RSF | Brokers <geral@rsfbrokers.pt>"), "geral@rsfbrokers.pt");
+});
+
+test("extractEmailAddress passes a plain email through unchanged (old case: user = email)", () => {
+  assert.equal(extractEmailAddress("leads@rsfbrokers.pt"), "leads@rsfbrokers.pt");
 });
 
 test("encodeHeaderValue leaves plain ASCII untouched", () => {

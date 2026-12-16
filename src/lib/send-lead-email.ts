@@ -1,5 +1,5 @@
 import { sendMailSmtp, SmtpError } from "./smtp/client";
-import { buildMessage, sanitizeHeaderValue } from "./smtp/protocol";
+import { buildMessage, extractEmailAddress, sanitizeHeaderValue } from "./smtp/protocol";
 import { site } from "./site-data";
 
 export type LeadEmailResult = { ok: true } | { ok: false; reason: string };
@@ -51,7 +51,7 @@ export async function sendLeadEmail(opts: {
 
   try {
     await sendMailSmtp(
-      { host, port, secure, user, pass, envelopeFrom: user, envelopeTo: to },
+      { host, port, secure, user, pass, envelopeFrom: extractEmailAddress(from), envelopeTo: to },
       message
     );
     return { ok: true };
