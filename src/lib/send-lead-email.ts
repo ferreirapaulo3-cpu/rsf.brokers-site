@@ -16,7 +16,7 @@ export type LeadEmailResult = { ok: true } | { ok: false; reason: string };
  *   SMTP_USER      - SMTP auth username
  *   SMTP_PASS      - SMTP auth password / app password
  *   SMTP_FROM      - envelope + header From address (falls back to SMTP_USER)
- *   LEAD_EMAIL_TO  - destination mailbox (falls back to rsf.brokers@gmail.com)
+ *   LEAD_EMAIL_TO  - destination mailbox (falls back to geral@rsfbrokers.pt)
  *
  * No provider is assumed and no credentials are invented here — if the variables
  * are missing, sending fails loudly (never a fake "ok:true").

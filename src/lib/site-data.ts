@@ -19,7 +19,7 @@ export const site = {
     mobile: "93 310 09 64",
     mobileHref: "+351933100964",
   },
-  email: "rsf.brokers@gmail.com",
+  email: "geral@rsfbrokers.pt",
   facebook: "https://www.facebook.com/p/RSF-Brokers-Neg%C3%B3cios-Seguros-100057524974999/",
   mapsEmbed:
     "https://www.google.com/maps?q=Rua+Garcia+de+Orta+30+2720-252+Damaia+Amadora&output=embed",
