@@ -78,7 +78,7 @@ export function SiteFooter() {
         <div className="container-rsf py-5 flex flex-col md:flex-row md:items-center justify-between gap-3 text-xs text-primary-foreground/60">
           <p className="text-center md:text-left">
             © {new Date().getFullYear()} RSF | Brokers — Negócios Seguros. Mediador de seguros. Todos os
-            direitos reservados. Registo ISP: 309 302 840.
+            direitos reservados. Registo ASF: 309 302 840.
           </p>
           <div className="flex flex-col items-center gap-3 md:flex-row md:items-center md:gap-4">
             <a href="#legal" className={cn("text-center md:text-right hover:text-accent transition-colors", focusRing)}>
