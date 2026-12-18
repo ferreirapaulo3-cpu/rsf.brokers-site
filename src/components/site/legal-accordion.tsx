@@ -261,7 +261,7 @@ export function LegalAccordion() {
           </p>
           <ul className="list-disc pl-6 text-foreground/80 leading-relaxed mb-4 space-y-1">
             <li><strong>Mediador responsável:</strong> {site.responsible}</li>
-            <li><strong>Registo ISP:</strong> 309 302 840</li>
+            <li><strong>Registo ASF:</strong> 309 302 840</li>
             <li><strong>Morada:</strong> {site.address.line1}, {site.address.postalCode} {site.address.city}, {site.address.country}</li>
             <li><strong>Email:</strong> <a href={`mailto:${site.email}`} className="text-primary underline">{site.email}</a></li>
             <li><strong>Telefone fixo:</strong> <a href={`tel:${site.phones.fixedHref}`} className="text-primary underline">{site.phones.fixed}</a></li>
